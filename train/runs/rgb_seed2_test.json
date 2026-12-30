@@ -1,0 +1,38 @@
+{
+ "rule": {
+  "image_thr": 0.9500000000000001,
+  "min_pct": 0.0,
+  "hard": true,
+  "min_road": 0.0005
+ },
+ "validation": {
+  "mae": 6.89,
+  "zero_acc": 0.9215,
+  "precision": 0.821,
+  "recall": 0.78,
+  "f1": 0.8,
+  "mae_clear": 3.01,
+  "mae_partial": 25.84,
+  "mae_full": 20.33,
+  "mae_all_zero": 16.23,
+  "acc_all_zero": 0.7986,
+  "n": 293,
+  "road_iou": 0.7767,
+  "blocked_iou": 0.3936
+ },
+ "test": {
+  "mae": 8.0,
+  "zero_acc": 0.8754,
+  "precision": 0.815,
+  "recall": 0.611,
+  "f1": 0.698,
+  "mae_clear": 2.82,
+  "mae_partial": 23.53,
+  "mae_full": 25.4,
+  "mae_all_zero": 18.62,
+  "acc_all_zero": 0.7639,
+  "n": 305,
+  "road_iou": 0.7637,
+  "blocked_iou": 0.4613
+ }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pt
+images/
+masks/
+out/
+train/yolo_ds/
